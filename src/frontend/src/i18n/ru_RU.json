@@ -4,8 +4,7 @@
         "href": {
             "phone": "tel:+79202261666",
             "email": "mailto:Polimerbeton-vrn@yandex.ru",
-            "telegram": "https://t.me/Polimerbeton_vrn",
-            "whatsapp": "https://wa.me/79202261666"
+            "telegram": "https://t.me/Polimerbeton_vrn"
         },
         "logo": {
             "a11y__aria_label": "Вернуться на главную",
@@ -54,7 +53,6 @@
                     "phone": "Позвонить: +7(920)226-16-66",
                     "email": "Написать на почту: Polimerbeton-vrn@yandex.ru",
                     "telegram": "Написать в Telegram: @Polimerbeton_vrn",
-                    "whatsapp": "Написать в WhatsApp: +7(920)226-16-66",
                     "toggle_color_scheme": "Сменить тему оформления",
                     "reset_color_scheme": "Использовать системную тему",
                     "hamburger": "Открыть главное меню"
@@ -241,10 +239,6 @@
                     "telegram": {
                         "main_text": "Telegram — @Polimerbeton_vrn",
                         "href": "https://t.me/Polimerbeton_vrn"
-                    },
-                    "whatsapp": {
-                        "main_text": "WhatsApp — 8 920 226-16-66",
-                        "href": "https://wa.me/79202261666"
                     }
                 }
             }
