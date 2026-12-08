@@ -16,8 +16,8 @@
 ![GitHub Last Commit][last-commit-shield]
 ![GitHub Repo Size][repo-size-shield]
 
-[![Русский](https://img.shields.io/badge/Русский-indigo?style=for-the-badge)](README.md)
-[![English](https://img.shields.io/badge/English-purple?style=for-the-badge)](README.ENG.md)
+[![English](https://img.shields.io/badge/English-indigo?style=for-the-badge)](README.md)
+[![Русский](https://img.shields.io/badge/Русский-purple?style=for-the-badge)](README.ru.md)
 
 </div>
 
@@ -29,14 +29,14 @@
   <h1 align="center">PolimerBeton</h1>
 
   <p align="center">
-    📬 Многостраничный адаптивный рекламный сайт с формой обратной связи и базой данных клиентов.
+    🏗️ Polymer concrete business website featuring interactive 3D graphics and a contact form, powered by Django and deployed with Docker.
     <br />
     <br />
-    <img src="docs/assets/00__repo_cover.png" alt="Обложка репозитория" width="100%" />
+    <img src="docs/assets/00__repo_cover.png" alt="Repository Cover" width="100%" />
     <hr />
-    <b><a href="https://aleethey.github.io/PolimerBeton/">Демо</a></b>
+    <b><a href="https://aleethey.github.io/PolimerBeton/">Live Demo</a></b>
     &middot;
-    <b><a href="https://github.com/aLeeTheY/PolimerBeton/issues/new?labels=bug&template=bug-report---.md">Сообщить об ошибке</a></b>
+    <b><a href="https://github.com/aLeeTheY/PolimerBeton/issues/new?labels=bug&template=bug-report---.md">Report a Bug</a></b>
     <hr />
   </p>
 </div>
@@ -45,59 +45,59 @@
 <!-- ! --------------------- --->
 
 <details>
-  <summary>📦 Содержание</summary>
+  <summary>📦 Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-the-project">ℹ️ О проекте</a>
+      <a href="#about-the-project">ℹ️ About the Project</a>
       <ul>
         <li>
-          <a href="#showcase">🎬 Демонстрация работы</a>
+          <a href="#showcase">🎬 Showcase</a>
           <ul>
-            <li><a href="#landing-showcase">📱 Обзор лендинга (Desktop &amp; Mobile)</a></li>
-            <li><a href="#pages-showcase">🔔 Служебные страницы</a></li>
-            <li><a href="#threejs-showcase">🪐 Интерактивные 3D-сферы (Three.js)</a></li>
-            <li><a href="#vanilla-tilt-showcase">🃏 3D-эффект наклона карточек (Vanilla Tilt)</a></li>
-            <li><a href="#fullstack-showcase">🔄 Полный цикл обработки заявки (Форма ➔ БД ➔ Email)</a></li>
+            <li><a href="#landing-showcase">📱 Landing Page Walkthrough (Desktop &amp; Mobile)</a></li>
+            <li><a href="#pages-showcase">⚙️ Utility Pages</a></li>
+            <li><a href="#threejs-showcase">🪐 Interactive 3D Spheres (Three.js)</a></li>
+            <li><a href="#vanilla-tilt-showcase">🃏 3D Card Tilt Effect (Vanilla Tilt)</a></li>
+            <li><a href="#fullstack-showcase">🔄 End-to-End Request Flow (Form ➔ DB ➔ Email)</a></li>
           </ul>
         </li>
         <li>
-          <a href="#key-features">✨ Ключевые особенности</a>
+          <a href="#key-features">✨ Key Features</a>
           <ul>
             <li><a href="#google-lighthouse-benchmark">⚡ Google Lighthouse Benchmark</a></li>
           </ul>
         </li>
-        <li><a href="#built-with">🧰 Используемые технологии</a></li>
-        <li><a href="#project-structure">📂 Структура проекта</a></li>
-        <li><a href="#supported-browsers">🌐 Поддерживаемые браузеры</a></li>
+        <li><a href="#built-with">🧰 Built With</a></li>
+        <li><a href="#project-structure">📂 Project Structure</a></li>
+        <li><a href="#supported-browsers">🌐 Supported Browsers</a></li>
       </ul>
     </li>
     <li>
-      <a href="#quick-start">🚀 Начало работы</a>
+      <a href="#quick-start">🚀 Quick Start</a>
       <ul>
-        <li><a href="#clone-repository">1. 📥 Клонирование репозитория</a></li>
-        <li><a href="#env-setup">2. 🔐 Настройка переменных окружения</a></li>
+        <li><a href="#clone-repository">1. 📥 Clone the Repository</a></li>
+        <li><a href="#env-setup">2. 🔐 Environment Configuration</a></li>
         <li>
-          <a href="#deployment-methods">3. 🏗️ Выбор способа развёртывания</a>
+          <a href="#deployment-methods">3. 🏗️ Choosing a Deployment Method</a>
           <ul>
             <li>
-              <a href="#docker-method">🐳 Способ 1: Развёртывание через Docker Compose (рекомендуемый)</a>
+              <a href="#docker-method">🐳 Option 1: Deployment via Docker Compose (Recommended)</a>
               <ul>
-                <li><a href="#docker-prerequisites">📋 Предварительные требования</a></li>
+                <li><a href="#docker-prerequisites">📋 Prerequisites</a></li>
                 <li>
-                  <a href="#docker-build-launch">⚙️ Сборка и запуск контейнеров</a>
+                  <a href="#docker-build-launch">⚙️ Building and Running the Containers</a>
                   <ul>
-                    <li><a href="#docker-create-superuser">👤 Создание суперпользователя</a></li>
-                    <li><a href="#docker-troubleshooting">🛠️ Устранение проблем (опционально)</a></li>
+                    <li><a href="#docker-create-superuser">👤 Creating a Superuser</a></li>
+                    <li><a href="#docker-troubleshooting">🛠️ Troubleshooting (Optional)</a></li>
                   </ul>
                 </li>
               </ul>
             </li>
             <li>
-              <a href="#native-method">💻 Способ 2: Ручное развёртывание (Native / без Docker)</a>
+              <a href="#native-method">💻 Option 2: Manual Deployment (without Docker)</a>
               <ul>
-                <li><a href="#native-prerequisites">📋 Предварительные требования</a></li>
-                <li><a href="#native-build-frontend">🎨 Сборка Frontend</a></li>
-                <li><a href="#native-build-backend">🐍 Настройка Backend и запуск сервера</a></li>
+                <li><a href="#native-prerequisites">📋 Prerequisites</a></li>
+                <li><a href="#native-build-frontend">🎨 Building the Client-Side</a></li>
+                <li><a href="#native-build-backend">🐍 Setting Up the Backend and Starting the Server</a></li>
               </ul>
             </li>
           </ul>
@@ -105,143 +105,143 @@
       </ul>
     </li>
     <li>
-      <a href="#usage">💡 Использование</a>
+      <a href="#usage">💡 Usage</a>
       <ul>
-        <li><a href="#admin-panel">🎛️ Панель администратора</a></li>
+        <li><a href="#admin-panel">🎛️ Admin Panel</a></li>
       </ul>
     </li>
-    <li><a href="#development-challenges">🧠 Сложности при разработке</a></li>
-    <li><a href="#key-skills">📈 Полученные навыки</a></li>
-    <li><a href="#roadmap">🗺️ Дорожная карта</a></li>
-    <li><a href="#license">📄 Лицензия</a></li>
-    <li><a href="#contact">🤝 Контакты</a></li>
-    <li><a href="#acknowledgments">💖 Благодарности</a></li>
+    <li><a href="#development-challenges">🧠 Development Challenges</a></li>
+    <li><a href="#key-skills">📈 Key Skills</a></li>
+    <li><a href="#roadmap">🗺️ Roadmap</a></li>
+    <li><a href="#license">📄 License</a></li>
+    <li><a href="#contact">🤝 Contact</a></li>
+    <li><a href="#acknowledgments">💖 Acknowledgments</a></li>
   </ol>
 </details>
 
 <!-- ! --- ABOUT THE PROJECT --->
 <!-- ! --------------------- --->
 
-## ℹ️ О проекте <span id="about-the-project"></span>
+## ℹ️ About the Project <span id="about-the-project"></span>
 
-Цель проекта — создание рекламного лендинга с формой обратной связи. Сайт позволяет клиентам оставлять заявки, а владельцу — мгновенно получать уведомления о новых заказах.
+The goal of this project is to build a multi-page marketing landing page for a polymer concrete business. The site lets customers submit callback requests, while the owner receives instant email notifications and can manage the customer database via the Django admin panel.
 
 > [!NOTE]
-> Фронтенд-часть проекта построена на базе авторской сборки Gulp. Подробная документация по устройству пайплайна, конфигурациям и таскам доступна в репозитории:
+> The frontend is built on a custom Gulp setup. Its documentation is available in the repository:
 >
 > [**Wishbone-plus-Partners**](https://github.com/aLeeTheY/Wishbone-plus-Partners)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- DEMO / SHOWCASE --->
 <!-- ! ------------------- --->
 
-### 🎬 Демонстрация работы <span id="showcase"></span>
+### 🎬 Showcase <span id="showcase"></span>
 
-Ниже представлена видеодемонстрация ключевых возможностей сайта (_нажмите на любое изображение для перехода к живому онлайн-демо_):
+A video demonstration of the project is presented below _(click any image to open the live demo)_:
 
 <div align="center">
 
-#### 📱 Обзор лендинга (Desktop & Mobile) <span id="landing-showcase"></span>
+#### 📱 Landing Page Walkthrough (Desktop & Mobile) <span id="landing-showcase"></span>
 
-[![Обзор лендинга][01-website-walkthrough]](https://aleethey.github.io/PolimerBeton/)
+[![Landing page walkthrough][01-website-walkthrough]](https://aleethey.github.io/PolimerBeton/)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 🔔 Служебные страницы <span id="pages-showcase"></span>
+#### ⚙️ Utility Pages <span id="pages-showcase"></span>
 
-[![Служебные страницы][02-pages-walkthrough]](https://aleethey.github.io/PolimerBeton/)
+[![Utility pages][02-pages-walkthrough]](https://aleethey.github.io/PolimerBeton/)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 🪐 Интерактивные 3D-сферы (Three.js) <span id="threejs-showcase"></span>
+#### 🪐 Interactive 3D Spheres (Three.js) <span id="threejs-showcase"></span>
 
-[![Интерактивные 3D-сферы][03-threejs-interactivity]](https://aleethey.github.io/PolimerBeton/)
+[![Interactive 3D spheres][03-threejs-interactivity]](https://aleethey.github.io/PolimerBeton/)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 🃏 3D-эффект наклона карточек (Vanilla Tilt) <span id="vanilla-tilt-showcase"></span>
+#### 🃏 3D Card Tilt Effect (Vanilla Tilt) <span id="vanilla-tilt-showcase"></span>
 
-[![3D-эффект наклона карточек][04-vanilla-tilt-effects]](https://aleethey.github.io/PolimerBeton/)
+[![3D card tilt effect][04-vanilla-tilt-effects]](https://aleethey.github.io/PolimerBeton/)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 🔄 Полный цикл обработки заявки (Форма ➔ БД ➔ Email) <span id="fullstack-showcase"></span>
+#### 🔄 End-to-End Request Flow (Form ➔ DB ➔ Email) <span id="fullstack-showcase"></span>
 
-[![Полный цикл обработки заявки][05-fullstack-workflow]](https://aleethey.github.io/PolimerBeton/)
+[![End-to-end request flow][05-fullstack-workflow]](https://aleethey.github.io/PolimerBeton/)
 
 </div>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- KEY FEATURES --->
 <!-- ! ---------------- --->
 
-### ✨ Ключевые особенности <span id="key-features"></span>
+### ✨ Key Features <span id="key-features"></span>
 
-_Для удобства вся информация разбита по категориям._
+_For convenience, all information is divided into categories._
 
 <details>
-  <summary>🎨 Frontend, UI & Client-Side Interactive</summary>
+  <summary>🎨 Frontend & Client-Side Logic</summary>
 
-- **Custom UI/UX Design System:** Авторский макет страниц, спроектированный в **Figma** с использованием компонентной системы и адаптивной сетки.
-- **Fluid & Responsive Layout:** Адаптивная верстка на базе **Bootstrap** и **Bootstrap Icons** с кастомными SCSS-модулями для корректного отображения на всех типах устройств.
-- **Dark Mode Ecosystem:** Декларативная поддержка тёмной темы с возможностью ручного переключения и автоматическим сопоставлением с системными настройками ОС (<code encoded-by-transform-md="true">prefers&#8209;color&#8209;scheme</code>).
-- **3D WebGL Graphics (Blender & Three.js):** Моделирование и UV-текстурирование 3D-сфер в **Blender** (<code encoded-by-transform-md="true">.glb</code>) с последующей асинхронной сборкой интерактивной 3D-сцены в **Three.js** и Canvas в секции Hero.
-- **Micro-interactions & CSS Animations:** Объёмный 3D-эффект наклона карточек через **vanilla-tilt.js**, самостоятельные зацикленные декоративные CSS-анимации (<code encoded-by-transform-md="true">@keyframes</code>) и кастомные UI-переходы с аппаратным GPU-ускорением (<code encoded-by-transform-md="true">transform</code>, <code encoded-by-transform-md="true">will&#8209;change</code>), параллакс-эффекты и анимированный градиент в акцентных элементах. Декоративные анимации автоматически ставятся на паузу, когда элемент покидает viewport, — снижает нагрузку на CPU и экономит батарею на мобильных устройствах.
-- **Input Masking & Error Pages:** Валидация пользовательского ввода на клиенте с помощью **inputmask**, а также стилизованные кастомные страницы ошибок **404** и **500** в общем стиле сайта.
-- **Cookie Consent & Analytics:** Кастомный баннер управления согласием на использование cookie. Сторонние метрики (**Google Analytics + Yandex Metrica**) подключаются только после явного согласия пользователя.
+- 🎨 **Custom Design:** All page layouts are designed from scratch in **Figma**.
+- 📱 **Responsive Layout:** changes in component properties through a combination of the <code encoded-by-transform-md="true">clamp</code> function and media queries based on **Bootstrap**.
+- 🌓 **Dark Theme:** Manual toggle and automatic detection of OS system preferences (<code encoded-by-transform-md="true">prefers&#8209;color&#8209;scheme</code>).
+- 🌐 **3D WebGL Graphics:** Asynchronous loading of interactive 3D spheres (rendered via **Three.js**), modeled in **Blender** (<code encoded-by-transform-md="true">.glb</code>).
+- ✨ **Micro-interactions & CSS Effects:** 3D card tilt via **vanilla-tilt.js**, decorative CSS animations (<code encoded-by-transform-md="true">@keyframes</code>), and <code encoded-by-transform-md="true">transition</code> of component properties with hardware GPU acceleration (where possible). Animations are paused when an element leaves the viewport to reduce CPU load.
+- ⌨️ **Input Masks & Utility Pages:** Client-side input validation using the **inputmask** library, and custom server response pages: **404**, **500**, **success**, **fail**, **update**, and **limit**.
+- 🍪 **Cookies & Analytics:** Cookie consent banner. Analytics (**Google Analytics + Yandex Metrica**) are loaded only after explicit user consent.
 
 </details>
 
 <details>
-  <summary>⚙️ Backend & Database Architecture</summary>
+  <summary>⚙️ Backend & Database</summary>
 
-- **Django Core Architecture:** Модульная структура бэкенда (<code encoded-by-transform-md="true">MainApp</code>), управление зависимостями через **Poetry** и кастомизированная панель администратора.
-- **Database Field-Level Encryption:** Шифрование чувствительных данных клиентов на уровне отдельных полей моделей **ORM** (_Object-Relational Mapping_) перед сохранением в БД.
-- **Admin Panel Localization (i18n):** Локализация интерфейса панели администратора на базе системного механизма **GNU Gettext** (<code encoded-by-transform-md="true">.po</code>/<code encoded-by-transform-md="true">.mo</code>). Переводы касаются только админки — публичный сайт моноязычный (русский), так как ориентирован на российский рынок.
-- **Resilient Fallback Form Validation:** Двухуровневая проверка данных — клиентская маска дополнена строгой валидацией на стороне Django, гарантирующей обработку форм даже при отключенном JavaScript.
-- **Flexible Transactional Mail Pipeline:** Отправка сервисных уведомлений о заказах через два независимо конфигурируемых канала — стандартный протокол **SMTP** и **Mailjet HTTP API** (HTTPS-транспорт для VPS с заблокированными SMTP-портами). Каналы включаются через переменные окружения и могут работать как по отдельности, так и параллельно.
-- **Rate-Limited Form Submission:** Антиспам-защита формы обратной связи — не более 3 отправок с одного клиента в час. Счётчик сбрасывается каждый час, при превышении лимита пользователь получает отдельную страницу <code encoded-by-transform-md="true">limit&#8209;exceeded.html</code>. Защищает от флуда и автоматизированного спама без внешних капч-сервисов.
-- **Admin-Controlled Site Configuration:** Модель <code encoded-by-transform-md="true">SiteConfig</code> с редактируемыми через django-admin параметрами — официальный домен сайта и актуальная цена полимербетона. Значения прокидываются в шаблоны через контекст-процессор, что позволяет владельцу менять их без правок кода и пересборки фронтенда.
-
-</details>
-
-<details>
-  <summary>🐳 Инфраструктура, Docker & CI/CD</summary>
-
-- **Containerized Environments:** Мультистадийная изоляция через **Docker** и **Docker Compose** с разделением конфигураций для <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code> и <code encoded-by-transform-md="true">prod</code> (включая профиль с поддержкой <code encoded-by-transform-md="true">SELinux</code>).
-- **Nginx Reverse Proxy Stack & Automated SSL:** Динамическая маршрутизация виртуальных хостов и автоматический выпуск/продление SSL-сертификатов Let's Encrypt через сцепку **nginx-proxy**, **acme-companion** и **docker-gen**.
-- **Environment Configuration Blueprints:** Шаблоны файлов <code encoded-by-transform-md="true">.env.*.template</code>, задающие структуру переменных среды для генерации целевых <code encoded-by-transform-md="true">.env</code>-конфигураций под конкретный сценарий сборки.
-- **Automated SSH Deployment Workflow:** Настроенный сценарий автодеплоя через **GitHub Actions** и **SSH** для автоматического обновления контейнеров на VPS при пуше в ветку <code encoded-by-transform-md="true">main</code> _(по умолчанию отключён в текущей конфигурации репозитория)_.
+- 🐍 **Django-based Architecture:** Modular project structure (<code encoded-by-transform-md="true">MainApp</code>), dependency management via **Poetry**.
+- 🔐 **Data Encryption:** Sensitive customer data is encrypted at the individual field level of **ORM** models before being saved to the database.
+- 🌍 **Admin Panel Localization:** Admin interface translation via **GNU Gettext** (<code encoded-by-transform-md="true">.po</code>/<code encoded-by-transform-md="true">.mo</code>). The public site is monolingual (Russian).
+- 🛡️ **Two-Tier Form Validation:** Client-side input masks are backed by strict Django server-side validation, so forms are processed correctly even with JavaScript disabled.
+- ✉️ **Flexible Email Delivery:** Order notifications are sent via two independent channels — **SMTP** (enabled by default) or **Mailjet HTTP API** (optional, for VPS with blocked SMTP ports). Channels are configured via environment variables during deployment.
+- 🚦 **Spam Protection:** Rate limiting — no more than 3 form submissions per client per hour. Flood protection without external CAPTCHA services.
+- ⚙️ **Configuration Management:** The <code encoded-by-transform-md="true">SiteConfig</code> database model allows the owner to change the domain displayed on the site and the polymer concrete price via the admin panel without editing code or rebuilding the frontend.
 
 </details>
 
 <details>
-  <summary>⚡ Производительность & Оптимизация ассетов</summary>
+  <summary>🐳 Infrastructure, Docker & CI/CD</summary>
 
-- **Progressive WebGL Initialization:** Оптимизация показателя LCP за счет разделения инициализации UI и Three.js: отложенный запуск 3D-сцены через динамические импорты (<code encoded-by-transform-md="true">import()</code>), <code encoded-by-transform-md="true">requestIdleCallback</code> и использование 2D-спрайтов в качестве легких заглушек.
-- **Next-Gen Media Pipeline:** Автоматическая конвертация и отдача графики в форматах <code encoded-by-transform-md="true">.avif</code> и <code encoded-by-transform-md="true">.webp</code> с фолбеками через семантические структуры <code encoded-by-transform-md="true">&lt;picture&gt;</code>/<code encoded-by-transform-md="true">&lt;source&gt;</code>.
-- **Critical CSS & Resource Prioritization:** Внедрение концепции Critical CSS для мгновенной отрисовки первого экрана, предзагрузка ключевых шрифтов <code encoded-by-transform-md="true">.woff2</code> и Hero-графики с атрибутом <code encoded-by-transform-md="true">fetchpriority="high"</code>.
-- **Automated Gulp Pipeline & Nunjucks:** Сборка фронтенда на базе Gulp с компиляцией шаблонов **Nunjucks** (<code encoded-by-transform-md="true">.njk</code>) в минифицированные HTML/Django-шаблоны, быстрая сборка TypeScript через **Esbuild**, препроцессинг SCSS, оптимизация графики (**Sharp**, **SVGO**) и обработка HTML через PostHTML.
+- 🐳 **Service Containerization:** Isolation of the application, database, and web server via **Docker** and **Docker Compose** with separate configurations for <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, and <code encoded-by-transform-md="true">prod</code> (including the <code encoded-by-transform-md="true">prod</code> variant with <code encoded-by-transform-md="true">SELinux</code> support).
+- 🔒 **Reverse Proxy & SSL:** Traffic routing via **nginx-proxy**. Automatic updates of its configuration when containers change via **docker-gen**. Issuance and renewal of Let's Encrypt SSL certificates via **acme-companion**.
+- 📝 **Environment Variable Templates:** <code encoded-by-transform-md="true">.env.*.template</code> files serve as instructions for manual configuration filling before deployment.
+- 🚀 **Auto-deployment:** A **GitHub Actions** pipeline is configured to update containers on a VPS via SSH on pushes to the <code encoded-by-transform-md="true">main</code> branch _(disabled by default)_.
 
 </details>
 
 <details>
-  <summary>🛡️ Качество кода & Автоматический линтинг</summary>
+  <summary>⚡ Performance & Optimization</summary>
 
-- **Cross-Browser Layout Inspection:** Интеграция **Playwright** для запуска изолированных браузерных движков (Chromium, WebKit, Firefox) по требованию для ручной проверки адаптивности и верстки на этапе разработки.
-- **Targeted Browser Compatibility Guard:** Интеграция <code encoded-by-transform-md="true">.browserslistrc</code> со **Stylelint** (плагин <code encoded-by-transform-md="true">stylelint&#8209;no&#8209;unsupported&#8209;browser&#8209;features</code>), блокирующая коммит при использовании CSS-свойств, не поддерживаемых целевыми версиями браузеров.
-- **Strict Linting & Formatting Standards:** Автоматическая проверка кода перед коммитом через **Husky**, **lint-staged**, **ESLint**, **Stylelint** и **Prettier**.
-- **Conventional Commits:** Строгий контроль формата сообщений коммитов утилитой **commitlint**.
+- ⚡ **Deferred WebGL Initialization:** The 3D scene (in <code encoded-by-transform-md="true">index.html</code>) is loaded after the main UI via dynamic imports (<code encoded-by-transform-md="true">import()</code>) and <code encoded-by-transform-md="true">requestIdleCallback</code>. Before the <code encoded-by-transform-md="true">&lt;canvas&gt;</code> loads, 2D placeholders (images) are displayed to preserve the LCP metric.
+- 🖼️ **Optimized Image Loading:** During the build, images are automatically converted to <code encoded-by-transform-md="true">.avif</code> and <code encoded-by-transform-md="true">.webp</code> with <code encoded-by-transform-md="true">.png</code> fallbacks via <code encoded-by-transform-md="true">&lt;picture&gt;</code>/<code encoded-by-transform-md="true">&lt;source&gt;</code> tags.
+- 🎯 **Critical CSS & Prioritization:** Critical CSS is inlined into the HTML for instant rendering. <code encoded-by-transform-md="true">.woff2</code> fonts and the background image of the <code encoded-by-transform-md="true">#hero</code> section are preloaded in <code encoded-by-transform-md="true">&lt;head&gt;</code>.
+- 🏗️ **Automated Build Pipeline:** Gulp compiles **Nunjucks** into Django templates, TypeScript into JavaScript via **Esbuild**, optimizes raster and vector graphics (**Sharp**, **SVGO**), and processes generated HTML and CSS via PostHTML and PostCSS respectively.
 
 </details>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<details>
+  <summary>🛡️ Code Quality & Linting</summary>
+
+- 🖥️ **Cross-Browser Layout Testing:** Different web engines (Chromium, WebKit, Firefox) can optionally be launched via **Playwright** for manual layout testing and debugging (finding visual bugs and unsupported CSS properties).
+- 🛑 **Protection Against Incompatible CSS Properties:** **Browserslist** (<code encoded-by-transform-md="true">.browserslistrc</code>) is integrated with **Stylelint** via the <code encoded-by-transform-md="true">stylelint&#8209;no&#8209;unsupported&#8209;browser&#8209;features</code> plugin. **lint-staged** blocks commits if **Stylelint** finds errors, including the use of CSS properties unsupported by target browsers.
+- 📏 **Linting & Formatting:** Code checks before commit via **Husky**, **lint-staged**, **ESLint**, **Stylelint**, and formatting via **Prettier**.
+- 📝 **Commit Convention:** Commit message format control via **commitlint**.
+
+</details>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 #### ⚡ Google Lighthouse Benchmark <span id="google-lighthouse-benchmark"></span>
 
-В качестве подтверждения высокой оптимизации сайта ниже представлены результаты тестирования производительности в бенчмарке **Google Lighthouse** для десктопной и мобильной версий:
+Below are the **Google Lighthouse** benchmark results for the desktop and mobile versions:
 
 <div align="center">
 
@@ -251,110 +251,117 @@ _Для удобства вся информация разбита по кат�
 
 </div>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- BUILT WITH --->
 <!-- ! -------------- --->
 
-### 🧰 Используемые технологии <span id="built-with"></span>
+### 🧰 Built With <span id="built-with"></span>
 
-_Для удобства вся информация разбита по категориям._
+_For convenience, all information is divided into categories._
 
 <details>
-<summary>🎨 Frontend и инфраструктура сборки</summary>
+<summary>🎨 Frontend & Build Infrastructure</summary>
 
-- [![HTML5][HTML-logo]][HTML-url] <sup>— семантическая разметка и структура страниц</sup>
-- [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— компонентный шаблонизатор на этапе сборки (Gulp) для генерации итоговых HTML/Django-шаблонов</sup>
-- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— строгая типизация интерактивной клиентской логики</sup>
-- [![Three.js][ThreeJS-logo]][ThreeJS-url] <sup>— 3D-визуализация интерактивной сцены на WebGL</sup>
-- [![Sass][Sass-logo]][Sass-url] <sup>— CSS-препроцессор для архитектуры стилей по методологии BEM</sup>
-- [![Bootstrap][Bootstrap-logo]][Bootstrap-url] <sup>— UI-фреймворк для адаптивной сетки и базовых компонентов</sup>
-- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime-окружение для инструментов сборки</sup>
-  - [![Npm][Npm-logo]][Npm-url] <sup>— управление зависимостями фронтенда</sup>
-  - [![Gulp][Gulp-logo]][Gulp-url] <sup>— оркестрация задач сборки, минификации и оптимизации ассетов (PostCSS, Esbuild, Sharp, SVGO)</sup>
+- [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— templating engine for building HTML pages (Django templates) from reusable components</sup>
+- [![Sass][Sass-logo]][Sass-url] <sup>— CSS preprocessor for styles</sup>
+- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— strictly typed language for client-side logic development</sup>
+- [![Bootstrap][Bootstrap-logo]][Bootstrap-url] <sup>— CSS framework providing a responsive grid and many components</sup>
+- [![Three.js][ThreeJS-logo]][ThreeJS-url] <sup>— library for working with 3D on WebGL</sup>
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for executing JavaScript code</sup>
+  - [![npm][npm-logo]][npm-url] <sup>— package manager and dependency management</sup>
+  - [![Gulp][Gulp-logo]][Gulp-url] <sup>— task automation tool for builds</sup>
 
 </details>
 
 <details>
-<summary>🐍 Backend и База данных</summary>
+<summary>🐍 Backend & Database</summary>
 
-- [![Python][Python-logo]][Python-url] <sup>— основной язык серверной логики</sup>
-- [![Poetry][Poetry-logo]][Poetry-url] <sup>— детерминированное управление Python-зависимостями и виртуальным окружением</sup>
-- [![Django][Django-logo]][Django-url] <sup>— веб-фреймворк для бизнес-логики, ORM и административной панели</sup>
-- [![PostgreSQL][Postgres-logo]][Postgres-url] <sup>— реляционная система управления базами данных</sup>
-
-</details>
-
-<details>
-<summary>🐳 Docker и инфраструктура деплоя</summary>
-
-- [![Docker][Docker-logo]][Docker-url] <sup>— контейнеризация сервисов приложения</sup>
-- [![Docker Compose][Docker-Compose-logo]][Docker-Compose-url] <sup>— оркестрация многоконтейнерных окружений (<code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code>)</sup>
-- [![Nginx][Nginx-logo]][Nginx-url] <sup>— обратный прокси-сервер (**nginx-proxy**) для маршрутизации трафика</sup>
-- **ACME Companion** <sup>— автоматический выпуск и продление SSL-сертификатов Let's Encrypt</sup>
+- [![Python][Python-logo]][Python-url] <sup>— primary server-side language</sup>
+- [![Poetry][Poetry-logo]][Poetry-url] <sup>— Python dependency and virtual environment manager</sup>
+- [![Django][Django-logo]][Django-url] <sup>— web framework for business logic, ORM, and admin panel</sup>
+- [![PostgreSQL][Postgres-logo]][Postgres-url] <sup>— relational database management system</sup>
 
 </details>
 
 <details>
-<summary>🛡️ Контроль качества кода (QA & Linters)</summary>
+<summary>🧪 Testing</summary>
 
-- [![EditorConfig][EditorConfig-logo]][EditorConfig-url] <sup>— единые стандарты форматирования кода в команде</sup>
-- [![Browserslist][Browserslist-logo]][Browserslist-url] <sup>— единая конфигурация целевых браузеров для автопрефиксирования и валидации CSS-кода</sup>
-- [![ESLint][ESLint-logo]][ESLint-url] <sup>— статический анализ и линтинг TypeScript/JavaScript</sup>
-- [![Stylelint][Stylelint-logo]][Stylelint-url] <sup>— линтинг и валидация SCSS/CSS правил</sup>
-- [![Prettier][Prettier-logo]][Prettier-url] <sup>— автоматическое форматирование кода</sup>
-- [![Husky][Husky-logo]][Husky-url] <sup>— управление и автоматизация Git-хуков</sup>
-- [![lint-staged][lint-staged-logo]][lint-staged-url] <sup>— запуск линтеров только на измененные Git-файлы перед коммитом</sup>
-- [![Commitlint][Commitlint-logo]][Commitlint-url] <sup>— проверка сообщений коммитов на соответствие стандарту Conventional Commits</sup>
-- [![Playwright][Playwright-logo]][Playwright-url] <sup>— кроссбраузерное тестирование интерфейса</sup>
+- [![Playwright][Playwright-logo]][Playwright-url] <sup>— manual layout testing across browser engines: <code encoded-by-transform-md="true">Chromium</code> (Google Chrome), <code encoded-by-transform-md="true">Gecko</code> (Mozilla Firefox), and <code encoded-by-transform-md="true">WebKit</code> (Safari)</sup>
 
 </details>
 
 <details>
-<summary>🌿 Контроль версий и инфраструктура</summary>
+<summary>🐳 Docker & Deployment Infrastructure</summary>
 
-- [![Git][Git-logo]][Git-url] <sup>— распределенная система контроля версий</sup>
-- [![GitHub Actions][GitHubActions-logo]][GitHubActions-url] <sup>— автоматизация CI/CD пайплайнов</sup>
+- [![Docker][Docker-logo]][Docker-url] <sup>— containerization of application services</sup>
+- [![Docker Compose][Docker-Compose-logo]][Docker-Compose-url] <sup>— orchestration of multi-container environments (<code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code>)</sup>
+- [![Nginx][Nginx-logo]][Nginx-url] <sup>— reverse proxy server (**nginx-proxy**) for traffic routing</sup>
+- [![ACME Companion][acme-companion-logo]][acme-companion-url] <sup>— automatic issuance and renewal of Let's Encrypt SSL certificates</sup>
 
 </details>
 
 <details>
-<summary>🖥️ Программное окружение, IDE и дизайн</summary>
+<summary>🛡️ Code Quality (QA)</summary>
 
-- [![Blender][Blender-logo]][Blender-url] <sup>— 3D-моделирование геометрии, настройка материалов/UV-карт и экспорт моделей (.glb) для Three.js</sup>
-- [![Figma][Figma-logo]][Figma-url] <sup>— проектирование UI/UX макетов и экспорт векторных/растровых ассетов</sup>
-- [![Visual Studio Code][VSCode-logo]][VSCode-url] <sup>— основная IDE</sup>
+- [![Husky][Husky-logo]][Husky-url] <sup>— management of automatic Git hooks</sup>
+  - [![lint-staged][lint-staged-logo]][lint-staged-url] <sup>— running linters and formatters on files before committing (<code encoded-by-transform-md="true">pre&#8209;commit</code>)</sup>
+  - [![Commitlint][Commitlint-logo]][Commitlint-url] <sup>— validation of Git commit messages against standards (Conventional Commits)</sup>
+- [![Browserslist][Browserslist-logo]][Browserslist-url] <sup>— list of target browsers and their minimum versions</sup>
+- [![EditorConfig][EditorConfig-logo]][EditorConfig-url] <sup>— unified code style for various editors</sup>
+- [![ESLint][ESLint-logo]][ESLint-url] <sup>— linter for finding errors in TypeScript and JavaScript code</sup>
+- [![Stylelint][Stylelint-logo]][Stylelint-url] <sup>— linter for finding errors in CSS and SCSS code</sup>
+- [![Prettier][Prettier-logo]][Prettier-url] <sup>— automatic code formatting</sup>
 
 </details>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<details>
+<summary>🌿 Version Control & Infrastructure</summary>
+
+- [![Git][Git-logo]][Git-url] <sup>— version control system</sup>
+- [![GitHub][GitHub-logo]][GitHub-url] <sup>— platform for hosting source code and publishing releases</sup>
+- [![GitHub Pages][GithubPages-logo]][GithubPages-url] <sup>— static hosting for the live demo version of the website</sup>
+- [![GitHub Actions][GitHubActions-logo]][GitHubActions-url] <sup>— automation of CI/CD processes on GitHub</sup>
+
+</details>
+
+<details>
+<summary>🖥️ Environment, IDE & Design</summary>
+
+- [![Blender][Blender-logo]][Blender-url] <sup>— 3D asset modeling</sup>
+- [![Figma][Figma-logo]][Figma-url] <sup>— UI/UX design tool</sup>
+- [![Visual Studio Code][VSCode-logo]][VSCode-url] <sup>— code editor</sup>
+
+</details>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- PROJECT STRUCTURE --->
 <!-- ! --------------------- --->
 
-### 📂 Структура проекта <span id="project-structure"></span>
+### 📂 Project Structure <span id="project-structure"></span>
 
-Основные каталоги и файлы проекта:
+Key project directories and files:
 
 ```text
 PolimerBeton/
 │
 ├── .github/
 │   └── workflows/
-│       └── update_website_by_ssh.prod.yml          # GitHub CI/CD сценарий: обновление сайта на хостинге при пуше в ветку `main`
+│       └── update_website_by_ssh.prod.yml          # GitHub CI/CD workflow: update the site on the host on pushes to the `main` branch
 │
-├── .husky/                                         # Git-хуки
+├── .husky/                                         # Git hooks
 ├── .vscode/
 │
-├── deploy/                                         # конфигурационные файлы веб‑сервера
-│   ├── apache/                                     # конфиги Apache (если нужны для совместимости)
+├── deploy/                                         # web server configuration files
+│   ├── apache/                                     # Apache configs (not used in the project)
 │   │   └── .htaccess
 │   │
-│   ├── nginx/                                      # основная конфигурация nginx
+│   ├── nginx/                                      # main Nginx configuration
 │   │   ├── Dockerfile
 │   │   └── nginx.conf
 │   │
-│   ├── nginx-proxy/                                # nginx‑proxy (автоматический SSL / reverse proxy)
+│   ├── nginx-proxy/                                # Nginx-proxy (automatic SSL / reverse proxy)
 │   │   ├── vhost.d/
 │   │   │   └── default
 │   │   │
@@ -362,15 +369,15 @@ PolimerBeton/
 │   │   ├── custom.conf
 │   │   └── Dockerfile
 │   │
-│   └── templates/                                  # шаблоны для docker‑gen (используется nginx‑proxy)
+│   └── templates/                                  # templates for docker-gen (used by Nginx-proxy)
 │       └── docker-gen/
 │
-├── docs/                                           # прочие проектные файлы
-│   ├── assets/                                     # ассеты для README.md
-│   ├── database/                                   # схема базы данных
-│   └── utils/                                      # программные утилиты для обработки README.md
+├── docs/                                           # miscellaneous project files
+│   ├── assets/                                     # assets for README.md
+│   ├── database/                                   # database schema
+│   └── utils/                                      # utility scripts for processing README.md
 │
-├── env/                                            # шаблоны файлов переменных среды (.env) для разных сценариев сборки (dev, prod, staging)
+├── env/                                            # environment variable (.env) file templates for different build scenarios (dev, prod, staging)
 │   ├── .env.dev.template
 │   ├── .env.prod.db.template
 │   ├── .env.prod.proxy-companion.template
@@ -382,84 +389,84 @@ PolimerBeton/
 ├── src/
 │   ├── backend/
 │   │   ├── apps/
-│   │   │   └── MainApp/                            # исходники основного Django-приложения
-│   │   │       ├── migrations/                     # миграции базы данных
+│   │   │   └── MainApp/                            # source code of the main Django app
+│   │   │       ├── migrations/                     # database migrations
 │   │   │       │
 │   │   │       ├── static/
-│   │   │       │   └── MainApp/                    # статика сайта | генерируется при сборке
+│   │   │       │   └── MainApp/                    # site static files | generated at build time
 │   │   │       │       └── .gitkeep
 │   │   │       │
 │   │   │       ├── templates/
 │   │   │       │   ├── email/
-│   │   │       │   │   └── message_template.html   # шаблон электронного письма
+│   │   │       │   │   └── message_template.html   # email template
 │   │   │       │   │
-│   │   │       │   ├── MainApp/                    # шаблоны основных страниц сайта (index.html, 404.html, ..., etc.) | генерируются при сборке
+│   │   │       │   ├── MainApp/                    # main site page templates (index.html, 404.html, etc.) | generated at build time
 │   │   │       │   │   └── .gitkeep
 │   │   │       │   │
-│   │   │       │   └── meta/                       # meta-файлы сайта (robots.txt, humans.txt, ..., etc.) | генерируются при сборке
+│   │   │       │   └── meta/                       # site meta files (robots.txt, humans.txt, etc.) | generated at build time
 │   │   │       │       └── .gitkeep
 │   │   │       │
 │   │   │       ├── __init__.py
-│   │   │       ├── admin.py                        # кастомизация панели администратора
+│   │   │       ├── admin.py                        # admin panel customization
 │   │   │       ├── apps.py
-│   │   │       ├── context_processors.py           # контекст‑процессоры, используемые в шаблонах
-│   │   │       ├── forms.py                        # валидатор формы
-│   │   │       ├── models.py                       # модели базы данных
-│   │   │       ├── sitemaps.py                     # генератор sitemap.xml
-│   │   │       ├── tests.py                        # файл для unit-тестов
-│   │   │       ├── urls.py                         # основные url-маршруты сайта (только для приложения MainApp)
-│   │   │       └── views.py                        # обработка запросов (бизнес-логика)
+│   │   │       ├── context_processors.py           # context processors used in templates
+│   │   │       ├── forms.py                        # form validator
+│   │   │       ├── models.py                       # database models
+│   │   │       ├── sitemaps.py                     # sitemap.xml generator
+│   │   │       ├── tests.py                        # unit tests file
+│   │   │       ├── urls.py                         # main site URL routes (MainApp only)
+│   │   │       └── views.py                        # request handling (business logic)
 │   │   │
-│   │   ├── config/                                 # глобальная конфигурация Django-приложения
+│   │   ├── config/                                 # global Django project configuration
 │   │   │   ├── settings/
 │   │   │   │   ├── __init__.py
-│   │   │   │   ├── base.py                         # общие настройки для dev & prod
-│   │   │   │   ├── dev.py                          # настройки, используемые при сборке в dev-режиме
-│   │   │   │   └── prod.py                         # настройки, используемые при сборке в prod-режиме
+│   │   │   │   ├── base.py                         # shared settings for dev and prod
+│   │   │   │   ├── dev.py                          # settings for dev-mode builds
+│   │   │   │   └── prod.py                         # settings for prod-mode builds
 │   │   │   │
 │   │   │   ├── __init__.py
 │   │   │   ├── asgi.py
-│   │   │   ├── urls.py                             # глобальные url-маршруты сайта
+│   │   │   ├── urls.py                             # global site URL routes
 │   │   │   └── wsgi.py
 │   │   │
-│   │   ├── locale/                                 # файлы переводов для админки
+│   │   ├── locale/                                 # translation files for the admin panel
 │   │   │   └── ru/
 │   │   │       └── LC_MESSAGES
-│   │   │           ├── django.mo                   # бинарник с переводами (gettext)
-│   │   │           └── django.po                   # исходник с переводами (gettext)
+│   │   │           ├── django.mo                   # compiled translations (gettext)
+│   │   │           └── django.po                   # translation source (gettext)
 │   │   │
-│   │   ├── scripts/                                # скрипты запуска Django-приложения в Docker (dev & prod)
+│   │   ├── scripts/                                # Django app startup scripts for Docker (dev and prod)
 │   │   │   ├── entrypoint.prod.sh
 │   │   │   └── entrypoint.sh
 │   │   │
-│   │   ├── manage.py                               # CLI-интерфейс для управления Django-проектом
-│   │   ├── poetry.lock                             # зафиксированные зависимости для Python Virtual Env (.venv)
-│   │   └── pyproject.toml                          # описание Python-проекта и зависимости для Python Virtual Env (.venv)
+│   │   ├── manage.py                               # CLI for managing the Django project
+│   │   ├── poetry.lock                             # locked dependencies for the Python virtual env (.venv)
+│   │   └── pyproject.toml                          # Python project description and dependencies for the Python virtual env (.venv)
 │   │
 │   ├── frontend/
-│   │   ├── gulp/                                   # конфигурация Gulp-сборщика
-│   │   │   ├── config/                             # конфигурационные файлы (ключи CLI интерфейса, пути src/ & build/, FTP)
-│   │   │   ├── helpers/                            # вспомогательные скрипты
+│   │   ├── gulp/                                   # Gulp bundler configuration
+│   │   │   ├── config/                             # config files (CLI keys, src/ and build/ paths, FTP)
+│   │   │   ├── helpers/                            # helper scripts
 │   │   │   │
-│   │   │   └── tasks/                              # основные скрипты Gulp
-│   │   │       ├── assets/                         # скрипты обработки ассетов (шрифты, векторные иконки, растровые картинки и т.д.)
+│   │   │   └── tasks/                              # main Gulp scripts
+│   │   │       ├── assets/                         # asset-processing scripts (fonts, vector icons, raster images, etc.)
 │   │   │       │
 │   │   │       ├── core/
 │   │   │       │   ├── dev/
-│   │   │       │   │   ├── server.js               # запуск dev-сервера
-│   │   │       │   │   └── watch.js                # запуск watcher'ов
+│   │   │       │   │   ├── server.js               # dev server launcher
+│   │   │       │   │   └── watch.js                # real-time file change watchers
 │   │   │       │   │
-│   │   │       │   ├── clean.js                    # скрипт очистки build-файлов
-│   │   │       │   └── main-tasks.js               # основные пайплайны сборки
+│   │   │       │   ├── clean.js                    # build cleanup script
+│   │   │       │   └── main-tasks.js               # main build pipelines
 │   │   │       │
 │   │   │       ├── html/
 │   │   │       ├── meta/
 │   │   │       ├── scripts/
 │   │   │       ├── styles/
-│   │   │       └── utils/                          # скрипты с дополнительным функционалом (revison, zip и т.д.)
+│   │   │       └── utils/                          # scripts with extra functionality (revision, archiving, etc.)
 │   │   │
-│   │   ├── src/                                    # исходники Frontend-части приложения
-│   │   │   ├── assets/                             # ассеты
+│   │   ├── src/                                    # frontend source code
+│   │   │   ├── assets/                             # assets
 │   │   │   │   ├── audio/
 │   │   │   │   ├── fonts/
 │   │   │   │   ├── icons/
@@ -467,17 +474,17 @@ PolimerBeton/
 │   │   │   │   ├── misc/
 │   │   │   │   └── videos/
 │   │   │   │
-│   │   │   ├── html/                               # шаблоны страниц
-│   │   │   ├── i18n/                               # интернационализация / переводы
-│   │   │   ├── libs/                               # js-библиотеки
-│   │   │   ├── meta/                               # шаблоны meta-файлов (robots.txt, sitemap.xml, ..., etc.)
-│   │   │   ├── scss/                               # стили (формат Sass)
-│   │   │   ├── ts/                                 # скрипты (формат TypeScript)
+│   │   │   ├── html/                               # page templates
+│   │   │   ├── i18n/                               # internationalization / translations
+│   │   │   ├── libs/                               # third-party JS libraries
+│   │   │   ├── meta/                               # meta file templates (robots.txt, sitemap.xml, etc.)
+│   │   │   ├── scss/                               # styles (Sass format)
+│   │   │   ├── ts/                                 # scripts (TypeScript format)
 │   │   │   │
-│   │   │   └── site.config.json                    # конфигурации URL для различных сценариев сборки
+│   │   │   └── site.config.json                    # URL configs for different build scenarios
 │   │   │
 │   │   ├── tests/
-│   │   │   └── playwright/                         # скрипт запуска браузеров Playwright для ручного тестирования качества верстки (Chrome, Firefox & Safari)
+│   │   │   └── playwright/                         # optional launch of web engines (Chrome, Firefox or Safari) via Playwright for manual layout testing
 │   │   │       ├── example.spec.ts
 │   │   │       └── start_manual_website_test_in_playwright_browsers.ts
 │   │   │
@@ -495,8 +502,8 @@ PolimerBeton/
 │   │   ├── svgo.config.mjs
 │   │   └── tsconfig.json
 │   │
-│   ├── Dockerfile                                  # сценарий сборки Docker-образа (режим dev)
-│   └── Dockerfile.prod                             # сценарий сборки Docker-образа (режим prod)
+│   ├── Dockerfile                                  # Docker image build script (dev mode)
+│   └── Dockerfile.prod                             # Docker image build script (prod mode)
 │
 ├── .dockerignore
 ├── .editorconfig
@@ -506,28 +513,28 @@ PolimerBeton/
 ├── .lintstagedrc.yml
 ├── .npmrc
 ├── .prettierignore
-├── .commitlint.config.ts
-├── docker-compose.prod-selinux.yml
-├── docker-compose.prod.yml                         # деплой в режиме продакшена
-├── docker-compose.staging.yml                      # деплой в режиме пре-продакшена
-├── docker-compose.yml                              # деплой в режиме разработки
+├── commitlint.config.ts
+├── docker-compose.prod-selinux.yml                 # production deployment configuration for SELinux-enabled systems
+├── docker-compose.prod.yml                         # production deployment configuration
+├── docker-compose.staging.yml                      # staging deployment configuration
+├── docker-compose.yml                              # development deployment configuration
 ├── LICENSE
 ├── package-lock.json
 ├── package.json
 ├── prettier.config.mts
-├── README.ENG.md
 ├── README.md
+├── README.ru.md
 └── tsconfig.json
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- SUPPORTED BROWSERS --->
 <!-- ! ---------------------- --->
 
-### 🌐 Поддерживаемые браузеры <span id="supported-browsers"></span>
+### 🌐 Supported Browsers <span id="supported-browsers"></span>
 
-Сайт проверен на корректность отображения и стабильность работы скриптов в актуальных версиях следующих браузеров:
+The website has been tested for correct rendering in the following browsers:
 
 - [![Google Chrome][GoogleChrome-logo]][GoogleChrome-url]
 - [![Microsoft Edge][MicrosoftEdge-logo]][MicrosoftEdge-url]
@@ -536,39 +543,39 @@ PolimerBeton/
 - [![Opera][Opera-logo]][Opera-url]
 
 > [!IMPORTANT]
-> Проверено в последних стабильных версиях указанных выше браузеров на момент релиза **[3.0.0](https://github.com/aLeeTheY/PolimerBeton/releases/tag/3.0.0)**.
+> Verified in the latest stable versions of the browsers listed above at the time of release **[3.0.0](https://github.com/aLeeTheY/PolimerBeton/releases/tag/3.0.0)**.
 >
-> **Дата последней проверки: 9 октября 2026**
+> **Last verified: October 9, 2026**
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- QUICK START --->
 <!-- ! --------------- --->
 
-## 🚀 Начало работы <span id="quick-start"></span>
+## 🚀 Quick Start <span id="quick-start"></span>
 
-_Следуйте приведённым ниже инструкциям для корректного развёртывания проекта._
+_Follow the instructions below to deploy the project correctly._
 
-### 1. 📥 Клонирование репозитория <span id="clone-repository"></span>
+### 1. 📥 Clone the Repository <span id="clone-repository"></span>
 
-Скачайте данный репозиторий в виде ZIP-архива или клонируйте его с помощью [Git][Git-url] и перейдите в каталог проекта:
+Download this repository as a ZIP archive or clone it using [Git][Git-url] and navigate to the project directory:
 
 ```sh
 git clone https://github.com/aLeeTheY/PolimerBeton
 cd PolimerBeton/
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### 2. 🔐 Настройка переменных окружения <span id="env-setup"></span>
+### 2. 🔐 Environment Configuration <span id="env-setup"></span>
 
-Создайте конфигурационные файлы в каталоге <code encoded-by-transform-md="true">env/</code> на основе соответствующих шаблонов <code encoded-by-transform-md="true">.env.*.template</code>. Проект поддерживает три профиля окружения: **development**, **staging** и **production**.
+Create configuration files in the <code encoded-by-transform-md="true">env/</code> directory based on the corresponding <code encoded-by-transform-md="true">.env.*.template</code> files. The project supports three environment profiles: **development**, **staging**, and **production**.
 
 > [!IMPORTANT]
-> Сборки <code encoded-by-transform-md="true">staging</code> и <code encoded-by-transform-md="true">prod</code> рассчитаны на развёртывание на публичном сервере (VPS/VDS) с привязанным доменным именем, так как включают в себя прокси-сервер (**nginx-proxy**) и автоматический выпуск SSL-сертификатов (**acme-companion**).
-> Для локальной разработки на ПК используйте <code encoded-by-transform-md="true">dev</code>-профиль (<code encoded-by-transform-md="true">docker&#8209;compose.yml</code>).
+> The <code encoded-by-transform-md="true">staging</code> and <code encoded-by-transform-md="true">prod</code> builds are intended for deployment on a public server (VPS/VDS) with a bound domain name, as they include a reverse proxy (**nginx-proxy**) and automatic SSL certificate issuance (**acme-companion**).
+> For local deployment of the project on a PC, use the <code encoded-by-transform-md="true">dev</code> profile (<code encoded-by-transform-md="true">docker&#8209;compose.yml</code>).
 
-Например, для подготовки окружения **production** перейдите в каталог <code encoded-by-transform-md="true">env/</code> и скопируйте шаблоны:
+For example, to prepare the **production** environment, navigate to the <code encoded-by-transform-md="true">env/</code> directory and copy the templates:
 
 ```sh
 cd env/
@@ -578,285 +585,296 @@ cp .env.prod.db.template .env.prod.db
 cp .env.prod.proxy-companion.template .env.prod.proxy-companion
 ```
 
-После этого в **каждом** из созданных файлов замените значения всех переменных, содержащих плейсхолдеры вида <code encoded-by-transform-md="true">&lt;...&gt;</code>, на собственные параметры (подробные пояснения указаны в названиях самих плейсхолдеров внутри шаблонов).
+After that, in **each** of the created files, replace all placeholder values of the form <code encoded-by-transform-md="true">&lt;...&gt;</code> with your own values (detailed explanations are provided in the names of the placeholders inside the templates).
 
-Пример заполнения для файла <code encoded-by-transform-md="true">.env.prod.db</code>:
+Example of filling out the <code encoded-by-transform-md="true">.env.prod.db</code> file:
 
 <div align="center">
 
-| Исходное значение                                                      | Пример заполнения                   | Обязательность  |
-| :--------------------------------------------------------------------- | :---------------------------------- | :-------------: |
-| <code encoded-by-transform-md="true">POSTGRES_DB=polimerbeton_db__prod</code>                                    | <code encoded-by-transform-md="true">POSTGRES_DB=polimerbeton_db__prod</code> |   опционально   |
-| <code encoded-by-transform-md="true">POSTGRES_USER=&lt;YOUR_DATABASE_USERNAME&gt;</code>                               | <code encoded-by-transform-md="true">POSTGRES_USER=admin</code>               | **обязательно** |
-| <code encoded-by-transform-md="true">POSTGRES_PASSWORD=&lt;YOUR_DATABASE_PASSWORD__DONT_MATCH_WITH_USERNAME&gt;</code> | <code encoded-by-transform-md="true">POSTGRES_PASSWORD=qwerty123456</code>    | **обязательно** |
+| Original value                                                         | Example value                       | Requirement  |
+| :--------------------------------------------------------------------- | :---------------------------------- | :----------: |
+| <code encoded-by-transform-md="true">POSTGRES_DB=polimerbeton_db__prod</code>                                    | <code encoded-by-transform-md="true">POSTGRES_DB=polimerbeton_db__prod</code> |   optional   |
+| <code encoded-by-transform-md="true">POSTGRES_USER=&lt;YOUR_DATABASE_USERNAME&gt;</code>                               | <code encoded-by-transform-md="true">POSTGRES_USER=admin</code>               | **required** |
+| <code encoded-by-transform-md="true">POSTGRES_PASSWORD=&lt;YOUR_DATABASE_PASSWORD__DONT_MATCH_WITH_USERNAME&gt;</code> | <code encoded-by-transform-md="true">POSTGRES_PASSWORD=qwerty123456</code>    | **required** |
 
 </div>
 
-Далее вернитесь в корень проекта для продолжения сборки:
+Then return to the project root to continue the build:
 
 ```sh
-# Возврат в корень проекта для последующей сборки
+# Return to the project root for subsequent builds
 cd ..
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### 3. 🏗️ Выбор способа развёртывания <span id="deployment-methods"></span>
+### 3. 🏗️ Choosing a Deployment Method <span id="deployment-methods"></span>
 
-_Дальнейшая сборка зависит от ваших задач: вы можете развернуть проект в изолированных контейнерах **Docker** или запустить его **нативно** на вашей хост-машине._
+_Further builds depend on your tasks: you can deploy the project in isolated **Docker** containers or run it **locally** on your host machine._
 
-#### 🐳 Способ 1: Развёртывание через Docker Compose (рекомендуемый) <span id="docker-method"></span>
+#### 🐳 Option 1: Deployment via Docker Compose (Recommended) <span id="docker-method"></span>
 
-##### 📋 Предварительные требования <span id="docker-prerequisites"></span>
+##### 📋 Prerequisites <span id="docker-prerequisites"></span>
 
-Установите [Docker][Docker-url] и плагин [Docker Compose][Docker-Compose-url].
+Install [Docker][Docker-url] and the [Docker Compose][Docker-Compose-url] plugin.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-##### ⚙️ Сборка и запуск контейнеров <span id="docker-build-launch"></span>
+##### ⚙️ Building and Running the Containers <span id="docker-build-launch"></span>
 
-Выберите предпочтительный файл конфигурации (<code encoded-by-transform-md="true">docker&#8209;compose.*.yml</code>) и запустите сборку:
+Select your preferred configuration file (<code encoded-by-transform-md="true">docker&#8209;compose.*.yml</code>) and start the build:
 
 ```sh
-# Пример для dev-конфигурации:
+# Example for dev configuration:
 docker compose up -d --build
 
-# Пример для prod-конфигурации:
+# Example for prod configuration:
 docker compose -f docker-compose.prod.yml up -d --build
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-###### 👤 Создание суперпользователя <span id="docker-create-superuser"></span>
+###### 👤 Creating a Superuser <span id="docker-create-superuser"></span>
 
 > [!NOTE]
-> В режиме <code encoded-by-transform-md="true">dev</code> учётная запись администратора создаётся автоматически при старте контейнера на основе переменных <code encoded-by-transform-md="true">DJANGO_SUPERUSER_*</code>.
+> In <code encoded-by-transform-md="true">dev</code> mode, the administrator account is created automatically on container startup based on the <code encoded-by-transform-md="true">DJANGO_SUPERUSER_*</code> variables.
 
-Для сборок <code encoded-by-transform-md="true">staging</code> и <code encoded-by-transform-md="true">prod</code> создайте **суперпользователя** административной панели Django вручную после успешного запуска контейнеров:
+For <code encoded-by-transform-md="true">staging</code> and <code encoded-by-transform-md="true">prod</code> builds, create the Django **superuser** manually after successfully starting the containers:
 
 ```sh
-# Через Docker CLI по имени контейнера (prod-конфигурация):
+# Via Docker CLI by container name (prod configuration):
 docker exec -it polimerbeton-app--prod python manage.py createsuperuser
 
-# Или через Docker Compose по имени сервиса (prod-конфигурация):
+# Or via Docker Compose by service name (prod configuration):
 docker compose -f docker-compose.prod.yml exec app python manage.py createsuperuser
 ```
 
-Далее следуйте инструкциям в консоли. После выполнения этих шагов проект считается успешно развёрнутым.
+Then follow the on-screen instructions. Once these steps are completed, the project is considered successfully deployed.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-###### 🛠️ Устранение проблем (опционально) <span id="docker-troubleshooting"></span>
+###### 🛠️ Troubleshooting (Optional) <span id="docker-troubleshooting"></span>
 
-_При нехватке оперативной памяти или дискового пространства на VPS сборка может завершиться с ошибкой. В этом случае попробуйте выполнить поэтапную сборку с предварительной очисткой кэша Docker._
+_If there is insufficient RAM or disk space on the VPS, the build may fail. In this case, try a phased build with preliminary Docker cache cleanup._
 
 > [!CAUTION]
-> Команды ниже удаляют неиспользуемые Docker-образы и кэш сборщика.
+> The commands below delete unused Docker images and the builder cache.
 
-1. Очистите неиспользуемые образы и кэш сборщика:
+1. Clean up unused images and the builder cache:
 
 ```sh
 docker image prune -f
 docker builder prune -f
 ```
 
-2. Соберите основной сервис приложения (<code encoded-by-transform-md="true">app</code>) отдельно:
+2. Build the main application service (<code encoded-by-transform-md="true">app</code>) separately:
 
 ```sh
 docker compose -f docker-compose.prod.yml build app
 ```
 
-3. Снова очистите промежуточный кэш и запустите остальные сервисы:
+3. Clean the intermediate cache again and start the remaining services:
 
 ```sh
 docker builder prune -f
 docker compose -f docker-compose.prod.yml up -d
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 💻 Способ 2: Ручное развёртывание (Native / без Docker) <span id="native-method"></span>
+#### 💻 Option 2: Manual Deployment (without Docker) <span id="native-method"></span>
 
-##### 📋 Предварительные требования <span id="native-prerequisites"></span>
+##### 📋 Prerequisites <span id="native-prerequisites"></span>
 
-Убедитесь, что в вашей системе установлены [Node.js][NodeJS-url], [Python][Python-url] и [Poetry][Poetry-url].
+Make sure [Node.js][NodeJS-url], [Python][Python-url], and [Poetry][Poetry-url] are installed on your system.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-##### 🎨 Сборка Frontend <span id="native-build-frontend"></span>
+##### 🎨 Building the Client-Side <span id="native-build-frontend"></span>
 
-В корне проекта установите NPM-зависимости и скомпилируйте фронтенд в директорию статики Django:
+At the project root, install NPM dependencies and compile the client-side files into the Django static directory:
 
 ```sh
-# Установка NPM-зависимостей
+# Install NPM dependencies
 npm install
 
-# Компиляция ассетов и шаблонов для Django
+# Compile assets and templates for Django
 npm run django -w @polimerbeton/frontend
 ```
 
-> [!IMPORTANT]
-> Подробная документация по CLI-командам, таскам и структуре сборщика вынесена в репозиторий:
+> [!NOTE]
+> The project can be used as a template (boilerplate) for your own landing pages. To understand the structure of the Gulp pipeline, its flags, and build scenarios, it is recommended to study the project documentation:
 >
 > [**Wishbone-plus-Partners**](https://github.com/aLeeTheY/Wishbone-plus-Partners).
->
-> Для работы с фронтендом в режиме Hot Reload запустите <code encoded-by-transform-md="true">npm run dev &#8209;w @polimerbeton/frontend</code> в отдельном терминале.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+> [!TIP]
+> To work with the client-side in Hot Reload mode, run <code encoded-by-transform-md="true">npm run dev &#8209;w @polimerbeton/frontend</code> in a separate terminal.
 
-##### 🐍 Настройка Backend и запуск сервера <span id="native-build-backend"></span>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Перейдите в директорию <code encoded-by-transform-md="true">src/backend/</code>, установите Python-зависимости и активируйте виртуальное окружение:
+##### 🐍 Setting Up the Backend and Starting the Server <span id="native-build-backend"></span>
+
+Navigate to the <code encoded-by-transform-md="true">src/backend/</code> directory, install Python dependencies, and activate the virtual environment:
 
 ```sh
 cd src/backend/
 
-# Установка зависимостей через Poetry и активация .venv
+# Install dependencies via Poetry and activate .venv
 poetry install
 poetry shell
 ```
 
-Выполните инициализацию базы данных и сборку статики:
+Initialize the database and build static files:
 
 ```sh
-# Создание миграций БД (при необходимости)
+# Create database migrations (if necessary)
 python manage.py makemigrations
 
-# Применение миграций БД
+# Apply database migrations
 python manage.py migrate
 
-# Сборка статических файлов
+# Build static files
 python manage.py collectstatic --noinput
 ```
 
-Создайте учётную запись администратора Django:
+Create a Django administrator account:
 
 ```sh
 python manage.py createsuperuser
 ```
 
-Запустите локальный сервер разработки:
+Start the local development server:
 
 ```sh
 python manage.py runserver
 ```
 
-По умолчанию тестовый сервер будет доступен по адресу <code encoded-by-transform-md="true">http://localhost:8000/</code> (<code encoded-by-transform-md="true">http://127.0.0.1:8000/</code>).
+By default, the test server will be available at <code encoded-by-transform-md="true">http://localhost:8000/</code> (<code encoded-by-transform-md="true">http://127.0.0.1:8000/</code>).
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- USAGE --->
 <!-- ! --------- --->
 
-## 💡 Использование <span id="usage"></span>
+## 💡 Usage <span id="usage"></span>
 
-После завершения этапа [**Начало работы**](#quick-start) проект будет доступен по вашему доменному имени (или на <code encoded-by-transform-md="true">http://localhost:8000/</code>, если используется конфигурация для разработки).
+After completing the [**Quick Start**](#quick-start) step, the project will be available at your domain name (or at <code encoded-by-transform-md="true">http://localhost:8000/</code> if using the development configuration).
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### 🎛️ Панель администратора <span id="admin-panel"></span>
+### 🎛️ Admin Panel <span id="admin-panel"></span>
 
-Для доступа к административному интерфейсу перейдите на страницу <code encoded-by-transform-md="true">/admin/</code>:
+> [!NOTE]
+> The Django admin panel is the site owner's dashboard. Through it, the owner can view customer requests and change individual site settings (for example, the domain and price via <code encoded-by-transform-md="true">SiteConfig</code>). It is not a CMS: pages are not edited through it — they are generated during the project build.
+
+To access the administrative interface, navigate to the <code encoded-by-transform-md="true">/admin/</code> page:
 
 ```
 https://your-domain.com/admin/
 ```
 
-Для входа используйте учётные данные суперпользователя. Если суперпользователь ещё не создан, воспользуйтесь инструкцией из раздела [Создание суперпользователя](#docker-create-superuser).
+Log in using the superuser credentials. If a superuser has not been created yet, follow the instructions in the [Creating a Superuser](#docker-create-superuser) section.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- DEVELOPMENT CHALLENGES --->
 <!-- ! -------------------------- --->
 
-## 🧠 Сложности при разработке <span id="development-challenges"></span>
+## 🧠 Development Challenges <span id="development-challenges"></span>
 
-- **Интеграция Gulp-пайплайна с Django:** Проектирование сквозного сборщика фронтенда (SCSS, TypeScript, Nunjucks, оптимизация ассетов) с генерацией валидных Django-шаблонов. Изоляция управляющих конструкций Django через механизмы экранирования (<code encoded-by-transform-md="true">{% raw %}</code>) и организация бесшовной передачи скомпилированных ассетов в структуру <code encoded-by-transform-md="true">MainApp/static/</code> и <code encoded-by-transform-md="true">MainApp/templates/</code>.
-- **Прогрессивная инициализация WebGL и оптимизация LCP:** Разделение жизненного цикла UI на критический и тяжелый. Запуск базового UI по <code encoded-by-transform-md="true">DOMContentLoaded</code>, отложенный запуск Three.js через динамические импорты (<code encoded-by-transform-md="true">import()</code>) со стратегией адаптивных задержек после <code encoded-by-transform-md="true">window.load</code> (2500 мс для Mobile для сохранения показателей LCP, 1000 мс для Desktop) и фоновая подгрузка модулей через <code encoded-by-transform-md="true">requestIdleCallback</code>. Использование 2D-спрайтов в качестве легких заглушек до монтирования Canvas.
-- **Оркестрация контейнеров и сетевая изоляция:** Проектирование отказоустойчивого взаимодействия между изолированными сервисами (Django, PostgreSQL, Nginx-proxy, ACME Companion) в единой сети Docker с правильным распределением volumes для сертификатов и статики.
-- **Селективный CI/CD деплой:** Настройка пайплайна в GitHub Actions для бесшовного обновления ветки <code encoded-by-transform-md="true">main</code> с пересборкой _только_ контейнера Django, не затрагивая базу данных и прокси-сервер.
-- **SEO и производительность (Google Lighthouse):** Глубокий аудит и оптимизация HTML-структуры, критического CSS и ассетов. Итог: **Accessibility / Best Practices / SEO — 100/100** на обеих платформах, **Performance — 97 (Desktop) и 83 (Mobile)**.
-- **Гибкая доставка писем:** Модуль отправки уведомлений с двумя независимо конфигурируемыми каналами — стандартный **SMTP** и **Mailjet HTTP API**. Каждый канал включается/отключается отдельно через переменные окружения на этапе сборки: их можно использовать по одиночке, одновременно или отключить оба. Mailjet-канал (поверх HTTPS) решает проблему VPS с заблокированными SMTP-портами (25 / 465 / 587).
+- **Integrating Gulp and Django:** configuring the build so that Nunjucks compiles into valid Django templates. This required isolating control tags (<code encoded-by-transform-md="true">{% raw %}</code>) and establishing the correct distribution of compiled assets into the <code encoded-by-transform-md="true">static/</code> and <code encoded-by-transform-md="true">templates/</code> directories.
+- **Optimizing LCP with WebGL:** loading Three.js was blocking the initial render. The issue was resolved through deferred initialization using dynamic imports and <code encoded-by-transform-md="true">requestIdleCallback</code>, as well as using 2D images as placeholders before the <code encoded-by-transform-md="true">&lt;canvas&gt;</code> mounts.
+- **Network isolation in Docker:** configuring secure interaction between containers (Gunicorn, PostgreSQL, Nginx) within a single isolated network (e.g., <code encoded-by-transform-md="true">polimerbeton&#8209;app&#8209;network&#8209;prod</code>, see the <code encoded-by-transform-md="true">docker&#8209;compose.prod.yml</code> file) and correctly mounting shared volumes for SSL certificates and static files.
+- **Selective Deployment (CI/CD):** configuring GitHub Actions so that pushing to the <code encoded-by-transform-md="true">main</code> branch rebuilds _**only**_ the application container (<code encoded-by-transform-md="true">app</code>), without triggering a rebuild of the database and proxy server containers.
+- **Dual-channel email delivery:** implementing independent channels for owner notifications (SMTP and Mailjet HTTP API) about client requests, activated via environment variables during the deployment process. Mailjet serves as a fallback to bypass SMTP port blocks on VPS without modifying the code.
+- **Performance analysis:** optimizing the DOM structure and injecting critical CSS to achieve high Core Web Vitals scores.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- KEY SKILLS --->
 <!-- ! -------------- --->
 
-## 📈 Полученные навыки <span id="key-skills"></span>
+## 📈 Key Skills <span id="key-skills"></span>
 
-- **UI/UX дизайн и адаптивная верстка:** Проектирование компонентных макетов в **Figma**, построение масштабируемой CSS-архитектуры по методологии **BEM** и создание адаптивных интерфейсов на **Bootstrap** с поддержкой тёмной темы.
-- **Fullstack разработка:** Построение серверной логики на **Django**, интеграция с **PostgreSQL**, реализация шифрования чувствительных данных на уровне ORM-моделей и разработка строго типизированных клиентских скриптов на **TypeScript**.
-- **3D-моделирование и WebGL (Blender & Three.js):** Моделирование геометрии сфер, наложение UV-текстур и экспорт <code encoded-by-transform-md="true">.glb</code>-файлов в **Blender**; асинхронная сборка 3D-сцены в Three.js с использованием динамических импортов (<code encoded-by-transform-md="true">import()</code>), <code encoded-by-transform-md="true">requestIdleCallback</code> и адаптивных таймаутов для защиты метрик загрузки (LCP/FCP).
-- **Автоматизация сборки (Gulp Pipeline):** Создание с нуля комплексного Gulp-сборщика для компиляции шаблонов **Nunjucks** в Django-шаблоны, сборки TS через **Esbuild**, оптимизации растровой/векторной графики (**Sharp**, **SVGO**) и генерации форматов <code encoded-by-transform-md="true">.avif</code>/<code encoded-by-transform-md="true">.webp</code>.
-- **DevOps и контейнеризация:** Проектирование мультиконтейнерных окружений в **Docker** и **Docker Compose** (<code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code>), настройка изолированных сетей, монтирования томов и поддержка конфигураций с <code encoded-by-transform-md="true">SELinux</code>.
-- **Обратный прокси и SSL:** Настройка **Nginx-proxy** для маршрутизации трафика и автоматизация выпуска/продления SSL-сертификатов Let's Encrypt через **ACME Companion**.
-- **CI/CD Автоматизация:** Настройка селективного автодеплоя через **GitHub Actions** и **SSH** для бесшовного обновления Django-контейнера на VPS без простоя базы данных и прокси-сервера.
-- **Оптимизация производительности (Lighthouse):** Внедрение концепции Critical CSS, предзагрузка ключевых ресурсов (<code encoded-by-transform-md="true">fetchpriority</code>, <code encoded-by-transform-md="true">.woff2</code>) и ассетов. Итог по метрикам **Accessibility / Best Practices / SEO — 100/100** на обеих платформах, **Performance — 97 (Desktop) и 83 (Mobile)**.
-- **Контроль качества кода (QA & DX):** Настройка единой конфигурации целевых браузеров (**Browserslist**) для сквозной валидации CSS/JS, автоматическая проверка перед коммитами (**Husky**, **lint-staged**, **ESLint**, **Stylelint**, **Prettier**, **Commitlint**) и интеграция **Playwright** для кроссбраузерной проверки верстки.
+- **Design and responsive layout:** creating mockups in **Figma** and translating them into code (Bootstrap, BEM methodology, dark theme support).
+- **Server-side and client-side development:** server-side logic in **Django**, running the application via the **Gunicorn** WSGI server, integration with the **PostgreSQL** DBMS, ORM-level encryption, and client-side logic in **TypeScript**.
+- **3D graphics (WebGL):** creating 3D models in **Blender** and their asynchronous rendering via **Three.js** while maintaining target loading metrics (LCP/FCP).
+- **Build automation:** configuring the Gulp setup (Nunjucks, Sass, Esbuild, Sharp, SVGO, PostHTML, PostCSS) to generate ready-to-use Django templates and optimized assets.
+- **Infrastructure:** containerization with **Docker** and **Docker Compose** (including a separate configuration for VPS with <code encoded-by-transform-md="true">SELinux</code> enabled), configuring container networking, and mounting shared volumes for storing SSL certificates, database, and static files.
+- **Web server and security:** configuring **Nginx-proxy** to receive traffic and forward it to the web application, automatic generation of Nginx routing configuration via **docker-gen**, and SSL certificate management via **ACME Companion** (Let's Encrypt).
+- **Automated deployment:** configuring application updates via **GitHub Actions** over **SSH** (rebuilding only the application container, without rebuilding the database and proxy server).
+- **Optimizing Core Web Vitals:** implementing critical CSS and preloading key resources.
+- **Quality assurance:** configuring linting (Husky, ESLint, Stylelint), formatting (Prettier), and manual cross-browser layout testing (**Playwright**).
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- ROADMAP --->
 <!-- ! ----------- --->
 
-## 🗺️ Дорожная карта <span id="roadmap"></span>
+## 🗺️ Roadmap <span id="roadmap"></span>
 
-- [x] Проектирование и верстка интерфейсов в **Figma:**
-  - [x] Основные страницы (<code encoded-by-transform-md="true">index.html</code>, <code encoded-by-transform-md="true">privacy.html</code>)
-  - [x] Страницы ответов сервера (<code encoded-by-transform-md="true">404.html</code>, <code encoded-by-transform-md="true">500.html</code>)
-  - [x] Страницы статусов обработки форм (<code encoded-by-transform-md="true">success.html</code>, <code encoded-by-transform-md="true">fail.html</code>, <code encoded-by-transform-md="true">updated.html</code>, <code encoded-by-transform-md="true">limit&#8209;exceeded.html</code>)
-  - [x] Шаблон системных HTML-писем для e-mail уведомлений
-- [x] Адаптивная верстка на **Bootstrap** (методология **BEM**, поддержка тёмной темы, CSS-анимации)
-- [x] Интеграция динамических UI-компонентов:
-  - [x] Интерактивная 3D-сцена со сферами на **Three.js** с отложенной инициализацией
-  - [x] 3D-эффекты наведения на карточки в секциях _Examples_ и _Legal_ (**Vanilla Tilt**)
-- [x] Автоматизация сборки фронтенда на **Gulp 5** (Nunjucks, Sass, TypeScript, оптимизация ассетов)
-- [x] Инфраструктура качества кода (Code Quality & DX):
-  - [x] Автоматическая проверка коммитов через Git-хуки (**Husky**, **lint-staged**, **commitlint**)
-  - [x] Статический анализ и форматирование кода (**ESLint**, **Stylelint** + **Browserslist**, **Prettier**, **EditorConfig**)
-  - [x] Кроссбраузерное ручное и автоматизированное тестирование интерфейса с помощью **Playwright**
-- [x] Интеграция верстки в шаблоны **Django**
-- [x] Проектирование архитектуры БД в **PostgreSQL** (клиенты и заявки на обратный звонок)
-- [x] Кастомизация панели администратора (**django-admin**) под текущие модели данных
-- [x] Интернационализация и локализация панели администратора
-- [x] SEO-оптимизация: динамическая генерация карты сайта (**Django Sitemaps**) и конфигурация поисковых файлов (<code encoded-by-transform-md="true">robots.txt</code>, <code encoded-by-transform-md="true">humans.txt</code>)
-- [x] Подсистема обработки форм: клиентская маска ввода (**Inputmask**), серверная валидация Django, индикация загрузки (UI-states) и уведомления о статусе отправки
-- [x] Антиспам-механизм формы: ограничение 3 отправок в час с автосбросом счётчика
-- [x] Разработка сервиса отправки HTML-уведомлений по протоколу **SMTP** через Django-шаблоны
-- [x] Разработка альтернативного сервиса уведомлений через **Mailjet** API
-- [x] Внедрение механизмов **шифрования и защиты персональных данных**
-- [x] Реализация механизма управления пользовательским согласием (**Cookie Consent**)
-- [x] Интеграция сторонних метрик (**Google Analytics + Yandex Metrica**) с соблюдением политики Cookie
-- [x] Контейнеризация и деплой с использованием **Docker:**
-  - [x] Конфигурация сред окружения (<code encoded-by-transform-md="true">.env.dev</code>, <code encoded-by-transform-md="true">.env.staging</code>, <code encoded-by-transform-md="true">.env.prod</code> с шаблонами под DB и Proxy-companion)
-  - [x] Подготовка конфигураций **Dockerfile** и **Dockerfile.prod** под задачи dev и prod окружений
-  - [x] Оркестрация контейнеров (**Django**, **PostgreSQL**, **Nginx-proxy**, **ACME Companion**) через <code encoded-by-transform-md="true">docker&#8209;compose</code> (поддержка <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code> и режимов **SELinux**)
-  - [x] Настройка веб-сервера **Nginx** (reverse proxy) и автоматизация SSL-сертификатов через **ACME Companion** (Let's Encrypt)
-- [x] Автоматизация **CI/CD** через **GitHub Actions:**
-  - [x] Автоматическая сборка и деплой при обновлении ветки <code encoded-by-transform-md="true">main</code> (по умолчанию отключено, см. выше)
+- [x] Designing interfaces in **Figma** and coding them:
+  - [x] Main pages:
+    - [x] <code encoded-by-transform-md="true">index.html</code>
+    - [x] <code encoded-by-transform-md="true">privacy.html</code>
+  - [x] Server response pages:
+    - [x] <code encoded-by-transform-md="true">404.html</code>
+    - [x] <code encoded-by-transform-md="true">500.html</code>
+    - [x] <code encoded-by-transform-md="true">success.html</code>
+    - [x] <code encoded-by-transform-md="true">fail.html</code>
+    - [x] <code encoded-by-transform-md="true">updated.html</code>
+    - [x] <code encoded-by-transform-md="true">limit&#8209;exceeded.html</code>
+  - [x] HTML template for e-mail notifications
+- [x] Responsive layout based on **Bootstrap**
+- [x] Integration of dynamic interface components:
+  - [x] Interactive 3D scene with spheres based on **Three.js** with deferred initialization
+  - [x] 3D hover effects on cards in the <code encoded-by-transform-md="true">#examples</code> and <code encoded-by-transform-md="true">#legal</code> sections (**Vanilla Tilt**)
+- [x] Automation of client-side builds on **Gulp 5** (Nunjucks, Sass, TypeScript, asset optimization)
+- [x] Code Quality Assurance (QA) infrastructure:
+  - [x] Automated commit checks via Git hooks (**Husky**, **lint-staged**, **commitlint**)
+  - [x] Static analysis and code formatting (**ESLint**, **Stylelint** + **Browserslist**, **Prettier**, **EditorConfig**)
+  - [x] Implementation of manual cross-browser layout testing capabilities using **Playwright**
+- [x] Integration of layout into **Django** templates
+- [x] Database architecture design in **PostgreSQL**
+- [x] Admin panel (**django-admin**) customization for current data models
+- [x] Internationalization and localization of the admin panel
+- [x] SEO optimization: dynamic sitemap generation (**Django Sitemaps**) and creation of meta files (<code encoded-by-transform-md="true">robots.txt</code>, <code encoded-by-transform-md="true">humans.txt</code>) for search engines
+- [x] Form processing subsystem: client-side input mask (**inputmask**), Django server-side validation, and server response notifications regarding submission status
+- [x] Form anti-spam mechanism: maximum 3 submissions per hour allowed; the counter automatically resets after an hour.
+- [x] Development of an email notification service (notifications) to the owner via **SMTP** protocol
+- [x] Development of an alternative email notification service (notifications) to the owner via **Mailjet** API
+- [x] Implementation of encryption and personal data protection mechanisms
+- [x] Implementation of user consent management (**Cookie Consent**)
+- [x] Integration of third-party analytics (**Google Analytics + Yandex Metrica**) in compliance with Cookie policy
+- [x] Containerization and automation of project deployment using **Docker:**
+  - [x] Creation of environment configuration templates (for <code encoded-by-transform-md="true">.env.dev</code>, <code encoded-by-transform-md="true">.env.staging</code>, and <code encoded-by-transform-md="true">.env.prod</code>)
+  - [x] Preparation of **Dockerfile** and **Dockerfile.prod**
+  - [x] Container orchestration (**Django**, **PostgreSQL**, **Nginx-proxy**, **ACME Companion**) via <code encoded-by-transform-md="true">docker&#8209;compose</code> (support for <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code>, and the <code encoded-by-transform-md="true">prod + selinux</code> variant)
+  - [x] **Nginx** web server configuration (reverse proxy) and SSL certificate issuance automation via **ACME Companion**
+- [x] **CI/CD** automation via **GitHub Actions:**
+  - [x] Automated build and deployment on <code encoded-by-transform-md="true">main</code> branch updates (disabled by default)
 
-Полный список планируемых функций и известных проблем доступен в разделе [Issues][issues-url].
+A full list of planned features and known issues is available in the [Issues][issues-url] section.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- LICENSE --->
 <!-- ! ----------- --->
 
-## 📄 Лицензия <span id="license"></span>
+## 📄 License <span id="license"></span>
 
 Copyright © 2024–2026 [aLeeTheY](https://github.com/aLeeTheY)
 
-Проект распространяется по лицензии [**PolyForm Noncommercial License 1.0.0**](https://polyformproject.org/licenses/noncommercial/1.0.0) и открыт для личного использования, обучения, исследований и некоммерческих целей. Коммерческое использование, перепродажа или использование в коммерческих продуктах запрещены.
+The project is distributed under the [**PolyForm Noncommercial License 1.0.0**](https://polyformproject.org/licenses/noncommercial/1.0.0) and is open for personal use, learning, research, and non-commercial purposes. Commercial use, resale, or use in commercial products is prohibited.
 
-Подробные условия и ограничения описаны в файле [<code encoded-by-transform-md="true">LICENSE</code>][license-url].
+The full terms and restrictions are described in the [<code encoded-by-transform-md="true">LICENSE</code>][license-url] file.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- CONTACT --->
 <!-- ! ----------- --->
 
-## 🤝 Контакты <span id="contact"></span>
+## 🤝 Contact <span id="contact"></span>
 
 <!-- [![GitHub][GitHub-logo]](https://github.com/aLeeTheY)
 [![Telegram][Telegram-logo]](https://t.me/aLeeTheY)
@@ -868,14 +886,14 @@ Telegram: [@aLeeTheY](https://t.me/aLeeTheY)
 <br/>
 Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- ACKNOWLEDGMENTS --->
 <!-- ! ------------------- --->
 
-## 💖 Благодарности <span id="acknowledgments"></span>
+## 💖 Acknowledgments <span id="acknowledgments"></span>
 
-[aLeeTheY](https://github.com/aLeeTheY) выражает благодарность разработчикам и сообществам следующих проектов:
+[aLeeTheY](https://github.com/aLeeTheY) thanks the developers and communities behind the following projects:
 
 - [Blender](https://www.blender.org/)
 - [Figma](https://www.figma.com/)
@@ -883,15 +901,18 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 - [Python](https://www.python.org/)
 - [Poetry](https://python-poetry.org/)
 - [Django](https://www.djangoproject.com/)
+- [Gunicorn](https://gunicorn.org/)
 - [PostgreSQL](https://www.postgresql.org/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Three.js](https://threejs.org/)
+- [Vanilla Tilt](https://github.com/micku7zu/vanilla-tilt.js)
 - [Sass](https://sass-lang.com/)
 - [Bootstrap](https://getbootstrap.com/)
 - [Bootstrap Icons](https://icons.getbootstrap.com/)
 - [Nunjucks](https://mozilla.github.io/nunjucks/)
+- [Inputmask](https://github.com/RobinHerbots/Inputmask)
 - [Node.js](https://nodejs.org/)
-- [Npm](https://www.npmjs.com/)
+- [npm](https://www.npmjs.com/)
 - [Gulp](https://gulpjs.com/)
 - [Esbuild](https://esbuild.github.io/)
 - [Sharp](https://sharp.pixelplumbing.com/)
@@ -925,14 +946,14 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools)
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
 
-Без этих инструментов разработка данного проекта была бы **невозможна**.
+Without these tools, this project would have been **impossible** to build.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ! --- MARKDOWN LINKS --->
 <!-- ! ------------------ --->
 
-<!-- * shields --->
+<!-- * shields -->
 
 [contributors-shield]: https://img.shields.io/github/contributors/aLeeTheY/PolimerBeton.svg?style=for-the-badge
 [contributors-url]: https://github.com/aLeeTheY/PolimerBeton/graphs/contributors
@@ -952,8 +973,6 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
 <!-- * techologies --->
 
-[HTML-logo]: https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white&style=for-the-badge
-[HTML-url]: https://html.spec.whatwg.org/
 [Nunjucks-logo]: https://custom-icon-badges.demolab.com/badge/Nunjucks-3d8137?logo=nunjucks&style=for-the-badge
 [Nunjucks-url]: https://mozilla.github.io/nunjucks/
 [Sass-logo]: https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff&style=for-the-badge
@@ -976,20 +995,26 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [Postgres-url]: https://www.postgresql.org/
 [Git-logo]: https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge
 [Git-url]: https://git-scm.com/
-[Nginx-logo]: https://img.shields.io/badge/nginx-009639?logo=nginx&logoColor=fff&style=for-the-badge
-[Nginx-url]: https://nginx.org/
+[GitHub-logo]: https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white
+[GitHub-url]: https://github.com/
+[GithubPages-logo]: https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white
+[GithubPages-url]: https://pages.github.com/
 [GitHubActions-logo]: https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white&style=for-the-badge
 [GitHubActions-url]: https://github.com/features/actions
+[Nginx-logo]: https://img.shields.io/badge/nginx-009639?logo=nginx&logoColor=fff&style=for-the-badge
+[Nginx-url]: https://nginx.org/
 [NodeJS-logo]: https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=for-the-badge
 [NodeJS-url]: https://nodejs.org/
-[Npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
-[Npm-url]: https://www.npmjs.com/
+[npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
+[npm-url]: https://www.npmjs.com/
 [Gulp-logo]: https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white
 [Gulp-url]: https://gulpjs.com/
 [Browserslist-logo]: https://custom-icon-badges.demolab.com/badge/browserslist-1d1d1d?logo=browserslist&style=for-the-badge
 [Browserslist-url]: https://github.com/browserslist/browserslist
 [ThreeJS-logo]: https://img.shields.io/badge/threedotjs-%23000000.svg?style=for-the-badge&logo=threedotjs&logoColor=white
 [ThreeJS-url]: https://threejs.org/
+[acme-companion-logo]: https://custom-icon-badges.demolab.com/badge/acme%20companion-4d70d5?logo=zerossl_white&style=for-the-badge
+[acme-companion-url]: https://github.com/nginx-proxy/acme-companion
 
 <!-- * linters & code format --->
 
@@ -997,7 +1022,7 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [ESLint-url]: https://eslint.org/
 [Stylelint-logo]: https://custom-icon-badges.demolab.com/badge/Stylelint-1b1b1d?logo=stylelint&style=for-the-badge
 [Stylelint-url]: https://stylelint.io/
-[Prettier-logo]: https://img.shields.io/badge/prettier-%23192a32?style=for-the-badge&logo=prettier&logoColor=dc524a
+[Prettier-logo]: https://img.shields.io/badge/prettier-F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black
 [Prettier-url]: https://prettier.io/
 [EditorConfig-logo]: https://custom-icon-badges.demolab.com/badge/EditorConfig-010101?logo=editorconfig&style=for-the-badge
 [EditorConfig-url]: https://editorconfig.org/
@@ -1012,7 +1037,7 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
 <!-- * ide & workspace --->
 
-[VSCode-logo]: https://custom-icon-badges.demolab.com/badge/VSCODE-0d1014?logo=vscode&logoColor=white&style=for-the-badge
+[VSCode-logo]: https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0d1014?logo=vscode&logoColor=white&style=for-the-badge
 [VSCode-url]: https://code.visualstudio.com/
 [Figma-logo]: https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white
 [Figma-url]: https://www.figma.com/
